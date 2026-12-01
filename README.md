@@ -14,6 +14,8 @@ RID-01 is an independently operated, **AI-assisted engineering project** explori
 
 RID-01 does **not** perform active radio-frequency radar, RF direction finding, or range estimation from RSSI. It computes display distance and bearing from cooperative broadcast position data relative to a selected receiver reference. It cannot verify the truth of a broadcast position or guarantee detection of aircraft.
 
+A later bench test connected RID-01 to the Windows SIEM lab through a USB-to-JSON bridge. When the ESP32 beacon lost power, the Ruko kept updating and Wazuh recorded one matching level 5 alert. [Case 08 in the SIEM portfolio](https://github.com/Forgedin3D/cybersecurit-hub-siem-lab/blob/main/cases/08-rid01-wazuh-source-continuity.md)
+
 ## Implemented and observed
 
 | Area | Evidence-based result |
